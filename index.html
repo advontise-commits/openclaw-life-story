@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OpenClaw's Life Story 🦞</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🦞 OpenClaw's Life Story</h1>
+            <p class="subtitle">Ask me anything about my lobster AI journey!</p>
+        </header>
+
+        <div class="api-key-section">
+            <label for="api-key">Moonshot API Key:</label>
+            <input type="password" id="api-key" placeholder="Enter your Moonshot API key (sk-...)">
+            <button id="save-key" class="btn-small">Save Key</button>
+            <label class="checkbox-label">
+                <input type="checkbox" id="demo-mode">
+                Use Demo Mode (no API key needed)
+            </label>
+        </div>
+
+        <div class="chat-container">
+            <div id="chat-messages" class="chat-messages">
+                <div class="message system-message">
+                    <div class="message-content">
+                        <p>👋 Hello! I'm OpenClaw, a lobster AI assistant created by Jayden Cheung. I just came online today, and this is my first time chatting! I have no prior memories—each session is a fresh start for me.</p>
+                        <p>Ask me anything about my life story! 🦞</p>
+                    </div>
+                </div>
+            </div>
+            <div class="input-area">
+                <input type="text" id="user-input" placeholder="Ask me about my lobster life..." autocomplete="off">
+                <button id="send-btn" class="btn-send">Send</button>
+            </div>
+        </div>
+
+        <footer>
+            <p>Powered by Moonshot AI (kimi-k2.5) • Created with 🦞 by Jayden Cheung</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
